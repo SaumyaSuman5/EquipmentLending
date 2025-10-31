@@ -1,0 +1,17 @@
+openapi: 3.0.1
+info:
+  title: Equipment Lending API
+  version: "1.0"
+  description: API spec for School Equipment Lending Portal (Phase 1)
+servers:
+  - url: http://localhost:4000/api
+paths:
+  /auth/login:
+    post:
+      summary: User login
+  /equipment:
+    get:
+      summary: List all equipment
+  /requests:
+    post:
+      summary: Create a new borrow request
